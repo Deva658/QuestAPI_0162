@@ -1,5 +1,6 @@
 package com.example.per11.apiservice
 
+import com.example.per11.modeldata.DataSiswa
 import retrofit2.http.GET
 import retrofit2.http.POST
 import retrofit2.http.Body
