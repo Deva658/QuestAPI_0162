@@ -8,9 +8,9 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.ktp.database.uicontroller.route.DestinasiEdit
-import com.ktp.database.viewmodel.EditViewModel
-import com.ktp.database.viewmodel.PenyediaViewModel
+import com.example.per11.uicontroller.route.DestinasiEdit
+import com.example.per11.viewmodel.EditViewModel
+import com.example.per11.viewmodel.PenyediaViewModel
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
