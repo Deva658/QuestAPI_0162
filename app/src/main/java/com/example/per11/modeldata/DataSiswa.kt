@@ -1,4 +1,4 @@
-package com.example.meet11.modeldata
+package com.example.per11.modeldata
 
 import kotlinx.serialization.Serializable
 
