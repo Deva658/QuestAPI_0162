@@ -1,7 +1,7 @@
-package com.example.meet11.repositori
+package com.example.per11.repositori
 
-import com.example.meet11.modeldata.DataSiswa
-import com.example.meet11.apiservice.ServiceApiSiswa
+import com.example.per11.modeldata.DataSiswa
+import com.example.per11.apiservice.ServiceApiSiswa
 import retrofit2.Response
 
 interface RepositoryDataSiswa {
