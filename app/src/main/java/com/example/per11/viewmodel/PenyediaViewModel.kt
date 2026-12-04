@@ -12,17 +12,18 @@ fun CreationExtras.aplikasiDataSiswa(): AplikasiDataSiswa =
             as AplikasiDataSiswa)
 
 object PenyediaViewModel {
-
     val Factory = viewModelFactory {
-
+        initializer { HomeViewModel(aplikasiDataSiswa().container.repositoryDataSiswa) }
+        initializer { EntryViewModel(aplikasiDataSiswa().container.repositoryDataSiswa) }
         initializer {
-            HomeViewModel(
+            DetailViewModel(
+                this.createSavedStateHandle(),
                 aplikasiDataSiswa().container.repositoryDataSiswa
             )
         }
-
         initializer {
-            EntryViewModel(
+            EditViewModel(
+                this.createSavedStateHandle(),
                 aplikasiDataSiswa().container.repositoryDataSiswa
             )
         }
