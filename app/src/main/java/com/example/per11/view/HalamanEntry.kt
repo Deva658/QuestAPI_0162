@@ -25,11 +25,11 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.per11.R
+import com.example.per11.modeldata.DetailSiswa
+import com.example.per11.modeldata.UIStateSiswa
 import com.example.per11.uicontroller.route.DestinasiEntry
-import com.example.per11.viewmodel.DetailSiswa
 import com.example.per11.viewmodel.EntryViewModel
 import com.example.per11.viewmodel.PenyediaViewModel
-import com.example.per11.viewmodel.UIStateSiswa
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
